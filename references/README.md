@@ -1,9 +1,8 @@
 # References
 
-`references.yaml` is the paper's consolidated bibliography in CSL-YAML
-(Pandoc's `references:` form). It is **generated**, not hand-edited: a
-projection of the Sociology Science bibliography records this research
-consulted.
+`references.yaml` is the paper's consolidated bibliography in CSL-YAML (Pandoc's `references:` form).
+It is **generated**, not hand-edited:
+a projection of the Sociology Science bibliography records this research consulted.
 
 | Input | Value |
 |---|---|
@@ -14,9 +13,8 @@ consulted.
 | Projection | `@red-cup-engineering/csl-yaml-services-section` 0.1.0 `project-bibliography-records-as-csl-yaml` (byte-deterministic; round-trips through `decode-csl-yaml` with 0 warnings) |
 | Style | `chicago-author-date.csl` from citation-style-language/styles at the commit in `chicago-author-date.csl.source-commit` |
 
-Two records are not yet projected because their filenames are not
-citekeys: `nps-racial-integrity` and `virginia-domestic-slave-trade`. They
-are renamed in the corpus first, then included.
+Two records are not yet projected because their filenames are not citekeys:
+`nps-racial-integrity` and `virginia-domestic-slave-trade`.
+They are renamed in the corpus first, then included.
 
-Each source's reading grade (how much of it was read) is in
-`research/evidence-crosswalk.md`, not in the CSL data.
+Each source's reading grade (how much of it was read) is in `research/evidence-crosswalk.md`, not in the CSL data.

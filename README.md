@@ -2,12 +2,7 @@
 
 *The future white, captive births, and the transatlantic reproduction of settler rule*
 
-[![Build](https://github.com/lenticule-science/white-repopulation/actions/workflows/build.yml/badge.svg)](https://github.com/lenticule-science/white-repopulation/actions/workflows/build.yml)
-[![Text: CC BY 4.0](https://img.shields.io/badge/text-CC%20BY%204.0-2a78d6)](LICENSES/CC-BY-4.0.txt)
-[![Code: MIT](https://img.shields.io/badge/code-MIT-2a78d6)](LICENSES/MIT.txt)
-[![REUSE](https://img.shields.io/badge/REUSE-compliant-2a78d6)](REUSE.toml)
-[![Indigenous data: CARE](https://img.shields.io/badge/Indigenous%20data-CARE-4b6f44)](docs/data-governance.md)
-[![Status: preprint, not peer reviewed](https://img.shields.io/badge/status-preprint%2C%20not%20peer%20reviewed-52514e)](docs/review-status.md)
+[![Build](https://github.com/lenticule-science/white-repopulation/actions/workflows/build.yml/badge.svg)](https://github.com/lenticule-science/white-repopulation/actions/workflows/build.yml) [![Text: CC BY 4.0](https://img.shields.io/badge/text-CC%20BY%204.0-2a78d6)](LICENSES/CC-BY-4.0.txt) [![Code: MIT](https://img.shields.io/badge/code-MIT-2a78d6)](LICENSES/MIT.txt) [![REUSE](https://img.shields.io/badge/REUSE-compliant-2a78d6)](REUSE.toml) [![Indigenous data: CARE](https://img.shields.io/badge/Indigenous%20data-CARE-4b6f44)](docs/data-governance.md) [![Status: preprint, not peer reviewed](https://img.shields.io/badge/status-preprint%2C%20not%20peer%20reviewed-52514e)](docs/review-status.md)
 
 **Morgan Sennhauser** (Lenticule Science) and **Codex 6.1** (disclosed AI research collaborator). Research direction: an anonymous contributor. [AI disclosure](docs/ai-disclosure.md).
 
@@ -36,9 +31,8 @@ Each [release](https://github.com/lenticule-science/white-repopulation/releases)
 
 ## Reproduce
 
-This repository holds the paper's knowledge and data only. Every step runs a FOSS
-service from Red Cup Engineering, pinned by commit in `package.json` (Node) or
-installed from its repository (Python):
+This repository holds the paper's knowledge and data only.
+Every step runs a FOSS service from Red Cup Engineering, pinned by commit in `package.json` (Node) or installed from its repository (Python):
 
 | Step | Data here | Service |
 |---|---|---|

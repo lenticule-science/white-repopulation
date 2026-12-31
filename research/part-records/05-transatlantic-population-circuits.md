@@ -1,8 +1,7 @@
 # Part IV process records (v0.1 working paper)
 
-Preserved verbatim from the working paper when it became a part of the
-integrated edition. These are records of the v0.1 commission and its
-review gates, not part of the published argument.
+Preserved verbatim from the working paper when it became a part of the integrated edition.
+These are records of the v0.1 commission and its review gates, not part of the published argument.
 
 ---
 title: "Exporting Subjects, Importing Settlers, Returning Models: Transatlantic Population Circuits and American Settler Reproduction, 1718–1935"

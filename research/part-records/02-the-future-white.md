@@ -1,8 +1,7 @@
 # Part I process records (v0.1 working paper)
 
-Preserved verbatim from the working paper when it became a part of the
-integrated edition. These are records of the v0.1 commission and its
-review gates, not part of the published argument.
+Preserved verbatim from the working paper when it became a part of the integrated edition.
+These are records of the v0.1 commission and its review gates, not part of the published argument.
 
 ---
 title: "The Future White: Selective Reproductive Ideals and the Continuity of Settler Rule"

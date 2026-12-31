@@ -1,21 +1,21 @@
 # Data governance: CARE and FAIR
 
-This repository applies the **CARE Principles for Indigenous Data Governance**
-(Collective benefit, Authority to control, Responsibility, Ethics; GIDA 2019)
-together with the **FAIR principles** (Findable, Accessible, Interoperable,
-Reusable). The machine-readable statement is the `care` block of
-[`paper.yaml`](../paper.yaml), which is projected into the release metadata.
+This repository applies the **CARE Principles for Indigenous Data Governance** (Collective benefit, Authority to control, Responsibility, Ethics;
+GIDA 2019) together with the **FAIR principles** (Findable, Accessible, Interoperable,
+Reusable).
+The machine-readable statement is the `care` block of [`paper.yaml`](../paper.yaml), which is projected into the release metadata.
 
 ## What data this repository holds
 
-- **Derived historical aggregates** (`data/derived/`): decade sums of published
-  demographic reconstructions. They contain no person-level data.
-- **Source records** (`data/records/`): structured extractions from published
-  court reports, enslaver correspondence, a Federal Writers' Project interview,
-  statutes and administrative reports. They name historical persons only as
-  those persons appear in already public sources.
-- **No Indigenous data are collected.** Passages on Indigenous nations rely on
-  published scholarship and public records.
+- **Derived historical aggregates** (`data/derived/`):
+  decade sums of published demographic reconstructions.
+  They contain no person-level data.
+- **Source records** (`data/records/`):
+  structured extractions from published court reports, enslaver correspondence, a Federal Writers' Project interview,
+  statutes and administrative reports.
+  They name historical persons only as those persons appear in already public sources.
+- **No Indigenous data are collected.**
+  Passages on Indigenous nations rely on published scholarship and public records.
 
 ## How CARE applies
 
@@ -28,22 +28,17 @@ Reusable). The machine-readable statement is the `care` block of
 
 ## Requests concerning a community or person
 
-Open an issue labeled `governance`, or write to the accountable author named
-in [`CITATION.cff`](../CITATION.cff). A request from a descendant community or
-an Indigenous nation is acknowledged within 14 days and decided by the
-accountable author. The decision and the change are recorded in
-[`CHANGELOG.md`](../CHANGELOG.md). Released versions are archived and cannot be
-altered, so a correction appears in the next version together with a
-correction notice.
+Open an issue labeled `governance`, or write to the accountable author named in [`CITATION.cff`](../CITATION.cff).
+A request from a descendant community or an Indigenous nation is acknowledged within 14 days and decided by the accountable author.
+The decision and the change are recorded in [`CHANGELOG.md`](../CHANGELOG.md).
+Released versions are archived and cannot be altered, so a correction appears in the next version together with a correction notice.
 
 ## FAIR
 
-- **Findable:** persistent release tags; CITATION.cff, codemeta and Zenodo
-  metadata; schema.org `ScholarlyArticle` JSON-LD.
+- **Findable:** persistent release tags;
+  CITATION.cff, codemeta and Zenodo metadata;
+  schema.org `ScholarlyArticle` JSON-LD.
 - **Accessible:** plain-text and open formats (Markdown, CSV, JSON, Turtle,
   SVG); no account needed.
-- **Interoperable:** Frictionless Data Package (`datapackage.json`), CSL-YAML
-  references, an OWL/SKOS vocabulary under `https://561.group/`, and W3C PROV-O
-  provenance.
-- **Reusable:** explicit licenses per file (REUSE.toml), reading grades per
-  source, and executable reproduction of every number.
+- **Interoperable:** Frictionless Data Package (`datapackage.json`), CSL-YAML references, an OWL/SKOS vocabulary under `https://561.group/`, and W3C PROV-O provenance.
+- **Reusable:** explicit licenses per file (REUSE.toml), reading grades per source, and executable reproduction of every number.
